@@ -1,0 +1,13 @@
+server:
+  port: 8080
+  
+file:
+  upload-dir: uploads   # relative folder to store files
+  
+spring:
+  application:
+    name: spring-boot-jwt
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
